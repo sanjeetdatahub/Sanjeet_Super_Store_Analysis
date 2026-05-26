@@ -1,8 +1,9 @@
 <<<<<<< HEAD
 # Sanjeet_Super_Store_Analysis
-=======
-**📊 Superstore Sales Analysis Project (Python Data Analysis)**
-👋 Introduction
+=======**📊 Superstore Sales Analysis Project (Python Data Analysis)**========
+
+
+**👋 Introduction**
 
 This project is a simple but powerful data analysis project using Python where I have worked on a Superstore dataset. The main idea of this project is to clean raw data, explore it, and extract meaningful business insights like sales, profit, top customers, and regional performance.
 
