@@ -87,13 +87,22 @@ Los Angeles
 Seattle
 San Francisco
 
+**📍 Top 10 Cities by Production:**
 <img width="838" height="560" alt="image" src="https://github.com/user-attachments/assets/624489d3-5083-425c-93d7-84197e57c268" />
 
-📍 Monthly Profit Graph
+**📍 Monthly Profit Graph**
+
 <img width="1189" height="590" alt="image" src="https://github.com/user-attachments/assets/b4dde08a-62a2-45ca-80be-a470140bd3cf" />
 
-📍 Category Sales Chart
+**📍 Category Sales Chart**
+
 <img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/b02d510f-7fb0-481e-a0bc-a0eaf5977796" />
+
+**📍Region wise Sales**
+
+<img width="636" height="658" alt="image" src="https://github.com/user-attachments/assets/2835d2b8-0f71-4a69-b260-7d18ebb40c9d" />
+
+
 
 
 📊 Key Insights
